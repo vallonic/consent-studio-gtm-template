@@ -802,23 +802,7 @@ ___WEB_PERMISSIONS___
           "key": "cookieAccess",
           "value": {
             "type": 1,
-            "string": "specific"
-          }
-        },
-        {
-          "key": "cookieNames",
-          "value": {
-            "type": 2,
-            "listItem": [
-              {
-                "type": 1,
-                "string": "consent-studio__storage"
-              },
-              {
-                "type": 1,
-                "string": "consent-studio__site__*"
-              }
-            ]
+            "string": "any"
           }
         }
       ]

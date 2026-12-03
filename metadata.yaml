@@ -1,6 +1,9 @@
 homepage: "https://consent.studio"
 documentation: "https://intercom.help/consent-studio"
 versions:
+  # 17. Cookie read permission
+  - sha: 0faecdf73e610610d548dfa85795c48273bd74ff
+    changeNotes: Fixed the tag stopping on your own pages at a booking or other platform; it can now read your domain's consent cookie there
   # 16. Consent Studio domain field
   - sha: 25285909ab74e2f327ccc4ab629f7e8dd941d7ae
     changeNotes: Added an optional Consent Studio domain field, for your own pages at a booking or other platform
